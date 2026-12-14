@@ -1,9 +1,4 @@
 {
-"476": {
-"src": "elsaeed",
-"sname": "ALZMENDA 20 MG 21 TAB - ألزميندا ٢٠ ملغ ٢١ قرصًا",
-"added": "2026-12-14"
-},
 "814": {
 "src": "elsaeed",
 "sname": "VONASPIRE 20mg 14 TAB - فوناسباير 20 ملغ 14 قرص",
@@ -104,11 +99,6 @@
 "sname": "EVASTINE 5MG / 5 ml SYRUP 100ML - إيفاستين ٥ ملغ / ٥ مل شراب ١٠٠ مل",
 "added": "2026-12-14"
 },
-"4730": {
-"src": "elsaeed",
-"sname": "FAWAR FRUIT 6 SACHETS - فوار فاكهة 6 أكياس",
-"added": "2026-12-14"
-},
 "4763": {
 "src": "elsaeed",
 "sname": "FEMARA 2.5 MG 30 TAB - فيمارا 2.5 ملغ 30 قرصًا",
@@ -139,11 +129,6 @@
 "sname": "ANDOPOXETINE 60 MG 6 TAB - أندوبوكستين 60 ملغ 6 أقراص",
 "added": "2026-12-14"
 },
-"5616": {
-"src": "elsaeed",
-"sname": "JUSTECHOL 5MG 28/TAB - جاستيكول ٥ ملغ ٢٨ قرصًا",
-"added": "2026-12-14"
-},
 "5786": {
 "src": "drugbook-store",
 "sname": "GYNERA 21 COATED TAB.",
@@ -152,11 +137,6 @@
 "6013": {
 "src": "drugbook-store",
 "sname": "HEPATO-FORTE 30 CAP",
-"added": "2026-12-14"
-},
-"6129": {
-"src": "elsaeed",
-"sname": "HI-GLITAZONE 30 MG 30 TAB - هاي-جليتازون 30 ملغ 30 قرص",
 "added": "2026-12-14"
 },
 "6325": {
@@ -459,11 +439,6 @@
 "sname": "PENTAFLU SYRUP 100 ML - شراب بنتافلو 100 مل",
 "added": "2026-12-14"
 },
-"8852": {
-"src": "elsaeed",
-"sname": "PENTAMIX SYRUP 120ML - شراب بنتاميكس 120 مل",
-"added": "2026-12-14"
-},
 "8863": {
 "src": "elsaeed",
 "sname": "PEPON 30 CAP - بيبون 30 كبسولة",
@@ -492,11 +467,6 @@
 "8915": {
 "src": "elsaeed",
 "sname": "RISCURE 1 MG 20 TAB - ريسكيور 1 ملغ 20 قرصًا",
-"added": "2026-12-14"
-},
-"8964": {
-"src": "elsaeed",
-"sname": "ROSUVAST 5 MG 14 TAB - روسوفاست ٥ ملغ ١٤ قرصًا",
 "added": "2026-12-14"
 },
 "8972": {
@@ -714,11 +684,6 @@
 "sname": "TOMEX PLUS 50 TAB - تومكس بلس 50 قرصًا",
 "added": "2026-12-14"
 },
-"9680": {
-"src": "elsaeed",
-"sname": "TORSAMOLEX 10 MG 20 TAB - تورساموليكس 10 ملغ 20 قرص",
-"added": "2026-12-14"
-},
 "9681": {
 "src": "elsaeed",
 "sname": "TORSAMOLEX 20 MG 20 TAB - تورساموليكس ٢٠ ملغ ٢٠ قرص",
@@ -909,11 +874,6 @@
 "sname": "WINDIPINE 10MG 30/TAB - وينديبين 10 ملغ 30 قرصًا",
 "added": "2026-12-14"
 },
-"10174": {
-"src": "elsaeed",
-"sname": "XALACOM 2.5 ML EYE DROPS® - قطرات العين زالاكوم 2.5 مل®",
-"added": "2026-12-14"
-},
 "10212": {
 "src": "elsaeed",
 "sname": "XITHRONE 200MG/5ML SUSP. 15ML - معلق زيثرون 200 ملغ/5 مل، 15 مل",
@@ -927,11 +887,6 @@
 "10217": {
 "src": "elsaeed",
 "sname": "XOLAMOL EYE DROP 5ML - قطرة عين زولامول ٥ مل",
-"added": "2026-12-14"
-},
-"10234": {
-"src": "elsaeed",
-"sname": "ZANDROS 20 CAPS - زاندروس ٢٠ كبسولة",
 "added": "2026-12-14"
 },
 "10235": {
@@ -1012,11 +967,6 @@
 "10371": {
 "src": "elsaeed",
 "sname": "PRIDOCAINE CREAM 15 GM - كريم بريدوكايين 15 غرام",
-"added": "2026-12-14"
-},
-"10383": {
-"src": "elsaeed",
-"sname": "NOVISTORIC 20MG 14 F.C TAB - نوفيستوريك ٢٠ ملغ ١٤ قرص مغلف",
 "added": "2026-12-14"
 },
 "10389": {
@@ -1104,11 +1054,6 @@
 "sname": "ALEJON WHITENING CREAM 50 ML - كريم أليخون لتفتيح البشرة 50 مل",
 "added": "2026-12-14"
 },
-"10852": {
-"src": "elsaeed",
-"sname": "SPERTILITY 14 SACHETS - سبيرتيليتي ١٤ كيسًا",
-"added": "2026-12-14"
-},
 "10870": {
 "src": "elsaeed",
 "sname": "MARNYS PROTECT SYRUP 125 ML - شراب مارنيز بروتكت 125 مل",
@@ -1157,11 +1102,6 @@
 "11179": {
 "src": "elsaeed",
 "sname": "ANALLERGE 4MG 60 TAB - أنالرج 4 ملغ 60 قرص",
-"added": "2026-12-14"
-},
-"11212": {
-"src": "elsaeed",
-"sname": "ANDORIVABAN 2.5 MG 20 TAB - أندوريفابان 2.5 ملغ 20 قرصًا",
 "added": "2026-12-14"
 },
 "11267": {
@@ -1217,11 +1157,6 @@
 "11415": {
 "src": "elsaeed",
 "sname": "ARIMIDEX 1 MG 28 TAB - أريميدكس 1 ملغ 28 قرصًا",
-"added": "2026-12-14"
-},
-"11418": {
-"src": "elsaeed",
-"sname": "ARIPIPRAZOLE 10 MG 20 TAB - أريبيبرازول 10 ملغ 20 قرص",
 "added": "2026-12-14"
 },
 "11434": {
@@ -1424,21 +1359,6 @@
 "sname": "CANDALKAN 8MG 14/TAB - كاندالكان 8 ملغ 14 قرصًا",
 "added": "2026-12-14"
 },
-"12503": {
-"src": "elsaeed",
-"sname": "CANDALKAN PLUS 16/12.50 MG 14 TAB - كاندالكان بلس 16/12.50 ملغ 14 قرصًا",
-"added": "2026-12-14"
-},
-"12573": {
-"src": "elsaeed",
-"sname": "CARDILOL 6.25 MG 30 TAB - كارديلول 6.25 ملغ 30 قرصًا",
-"added": "2026-12-14"
-},
-"12587": {
-"src": "elsaeed",
-"sname": "CARDIXIN 0.25MG 40/TAB - كارديكسين 0.25 ملغ 40 قرصًا",
-"added": "2026-12-14"
-},
 "12593": {
 "src": "drugbook-store",
 "sname": "CARE BY CARE PLUS CREAM 100 GM",
@@ -1492,11 +1412,6 @@
 "12849": {
 "src": "elsaeed",
 "sname": "CEVITIL 1GM 12/EFF.TAB - سيفيتيل 1 غرام 12 قرص فعال",
-"added": "2026-12-14"
-},
-"12850": {
-"src": "elsaeed",
-"sname": "CH ALPHA PLUS 10 SACHETS - سي إتش ألفا بلس 10 أكياس",
 "added": "2026-12-14"
 },
 "12858": {
@@ -1839,11 +1754,6 @@
 "sname": "FENTEX MOUTH SPRAY 60ML - بخاخ الفم فينتكس 60 مل",
 "added": "2026-12-14"
 },
-"14996": {
-"src": "elsaeed",
-"sname": "GRAPEXON ADVANCE 30 CAP - جرابيكسون أدفانس 30 كبسولة",
-"added": "2026-12-14"
-},
 "15005": {
 "src": "elsaeed",
 "sname": "TOMAZINE 10MG 30/TAB - تومازين 10 ملغ 30 قرصًا",
@@ -1879,11 +1789,6 @@
 "sname": "FORXIGA 10 MG 28 TAB - فوركسيجا 10 ملغ 28 قرصًا",
 "added": "2026-12-14"
 },
-"15270": {
-"src": "elsaeed",
-"sname": "FORXIGA 5 MG 28 TAB - فوركسيجا ٥ ملغ ٢٨ قرصًا",
-"added": "2026-12-14"
-},
 "15330": {
 "src": "elsaeed",
 "sname": "FROST ROLL ON 60 ML - رول فروست 60 مل",
@@ -1892,11 +1797,6 @@
 "15380": {
 "src": "elsaeed",
 "sname": "FUSI CREAM 30g - كريم فيوسي 30 غرام",
-"added": "2026-12-14"
-},
-"15425": {
-"src": "elsaeed",
-"sname": "VIOCYST 30 TAB - فيوسيست 30 قرصًا",
 "added": "2026-12-14"
 },
 "15459": {
@@ -1934,11 +1834,6 @@
 "sname": "GLUCOVANCE 1000/5 MG 30 TAB",
 "added": "2026-12-14"
 },
-"15792": {
-"src": "elsaeed",
-"sname": "GOLD FEM FOAM 150ML - رغوة ذهبية نسائية 150 مل",
-"added": "2026-12-14"
-},
 "15830": {
 "src": "drugbook-store",
 "sname": "GRALIPENTIN XR 300 MG 30 TABS.",
@@ -1957,26 +1852,6 @@
 "16133": {
 "src": "elsaeed",
 "sname": "HERBOLIN 10 SACHETS - هيربولين 10 أكياس",
-"added": "2026-12-14"
-},
-"16145": {
-"src": "elsaeed",
-"sname": "HERO BABY (AR) MILK 400 GM - حليب هيرو بيبي (AR) 400 غرام",
-"added": "2026-12-14"
-},
-"16146": {
-"src": "elsaeed",
-"sname": "HERO BABY (DIGEST) MILK 400 GM - حليب هيرو بيبي (دايجست) 400 غرام",
-"added": "2026-12-14"
-},
-"16148": {
-"src": "elsaeed",
-"sname": "HERO BABY (HA) MILK 400 GM - حليب هيرو بيبي (HA) 400 غرام",
-"added": "2026-12-14"
-},
-"16149": {
-"src": "elsaeed",
-"sname": "HERO BABY (LF) MILK 400 GM - حليب هيرو بيبي (خالي الدسم) 400 غرام",
 "added": "2026-12-14"
 },
 "16182": {
@@ -2002,16 +1877,6 @@
 "16363": {
 "src": "elsaeed",
 "sname": "ICOSALIP 1 GM 20 CAP - إيكوساليب 1 غرام 20 كبسولة",
-"added": "2026-12-14"
-},
-"16378": {
-"src": "elsaeed",
-"sname": "IKSARONT 2.5 MG 30 TAB - إكسارونت 2.5 ملغ 30 قرصًا",
-"added": "2026-12-14"
-},
-"16379": {
-"src": "elsaeed",
-"sname": "IKSARONT 5 MG 30 TAB - إكسارونت ٥ ملغ ٣٠ قرصًا",
 "added": "2026-12-14"
 },
 "16392": {
@@ -2059,11 +1924,6 @@
 "sname": "ITRAPEX 100MG 4/CAP - إيترابكس 100 ملغ 4/كبسولة",
 "added": "2026-12-14"
 },
-"16736": {
-"src": "elsaeed",
-"sname": "JARDIANCE 10 MG  30 TAB - جارديانس 10 ملغ 30 قرص",
-"added": "2026-12-14"
-},
 "16776": {
 "src": "elsaeed",
 "sname": "JOYPOX 60 MG 6 TAB - جويبوكس 60 ملغ 6 أقراص",
@@ -2102,16 +1962,6 @@
 "16928": {
 "src": "elsaeed",
 "sname": "KETORAL PLUS HAIR SHAMPOO 125ML - شامبو كيتورال بلس للشعر 125 مل",
-"added": "2026-12-14"
-},
-"17020": {
-"src": "elsaeed",
-"sname": "LACOSAMET 100MG 30 TAB - لاكوساميت 100 ملغ 30 قرص",
-"added": "2026-12-14"
-},
-"17023": {
-"src": "elsaeed",
-"sname": "LACOVIMP 100 MG 30 TAB - لاكوفيمب 100 ملغ 30 قرصًا",
 "added": "2026-12-14"
 },
 "17028": {
@@ -2179,19 +2029,9 @@
 "sname": "LIPITOR 20MG 28/TAB - ليبتور 20 ملغ 28 قرصًا",
 "added": "2026-12-14"
 },
-"17314": {
-"src": "elsaeed",
-"sname": "LIPITOR 40 MG 14 TAB - ليبتور 40 ملغ 14 قرصًا",
-"added": "2026-12-14"
-},
 "17355": {
 "src": "drugbook-store",
 "sname": "LIT UP WHITENING CREAM 50 GM",
-"added": "2026-12-14"
-},
-"17539": {
-"src": "elsaeed",
-"sname": "MACRO CARBAMIDE CREAM 50 GM - كريم ماكرو كارباميد 50 غرام",
 "added": "2026-12-14"
 },
 "17540": {
@@ -2317,11 +2157,6 @@
 "18213": {
 "src": "elsaeed",
 "sname": "MOXIFLOX 400 MG 10 TAB - موكسيفلوكس 400 ملغ 10 أقراص",
-"added": "2026-12-14"
-},
-"18223": {
-"src": "elsaeed",
-"sname": "MOZANGLIC 0.03/3MG 21/TAB - موزانجليك 0.03/3 ملغ 21/قرص",
 "added": "2026-12-14"
 },
 "18252": {
@@ -2564,11 +2399,6 @@
 "sname": "POLYFRESH EYE DROPS 10 ML - قطرات العين بولي فريش 10 مل",
 "added": "2026-12-14"
 },
-"19905": {
-"src": "elsaeed",
-"sname": "POTASSIUM-M 3.3GM/100ML SYRUP 120ML - شراب بوتاسيوم-إم 3.3 جم/100 مل 120 مل",
-"added": "2026-12-14"
-},
 "19919": {
 "src": "drugbook-store",
 "sname": "POWER COLD & FLU 20 TAB.",
@@ -2739,19 +2569,9 @@
 "sname": "RIVAROSPIRE 10 MG 20 TAB - ريفاروسبير 10 ملغ 20 قرص",
 "added": "2026-12-14"
 },
-"20902": {
-"src": "elsaeed",
-"sname": "RIVAROSPIRE 15 MG 42 TAB - ريفاروسبير 15 ملغ 42 قرص",
-"added": "2026-12-14"
-},
 "20904": {
 "src": "drugbook-store",
 "sname": "rivarospire 20 mg 28 tab",
-"added": "2026-12-14"
-},
-"20921": {
-"src": "elsaeed",
-"sname": "ROACCUTANE 20 MG 30 CAP - روأكيوتان 20 ملغ 30 كبسولة",
 "added": "2026-12-14"
 },
 "20989": {
@@ -2794,11 +2614,6 @@
 "sname": "سيلينجينا شامبو ضد القشرة 220 مل",
 "added": "2026-12-14"
 },
-"21392": {
-"src": "elsaeed",
-"sname": "BOBANA SOFT&#38;GENTLE ROLL.ON 50ML - بوبانا سوفت آند جنت رول أون ٥٠ مل",
-"added": "2026-12-14"
-},
 "21422": {
 "src": "elsaeed",
 "sname": "SENSODERM SOAP 80GM - صابون سينسوديرم 80 غرام",
@@ -2807,16 +2622,6 @@
 "21425": {
 "src": "drugbook-store",
 "sname": "SENZO-1 SOAP 100 GM",
-"added": "2026-12-14"
-},
-"21445": {
-"src": "elsaeed",
-"sname": "SERDOLECT 4 MG 10 TAB - سيردوليكت 4 ملغ 10 أقراص",
-"added": "2026-12-14"
-},
-"21469": {
-"src": "elsaeed",
-"sname": "SEROPIPE HAIR SHAMPOO 300 ML - شامبو سيروبيب للشعر 300 مل",
 "added": "2026-12-14"
 },
 "21470": {
@@ -2887,11 +2692,6 @@
 "21968": {
 "src": "elsaeed",
 "sname": "STARKOPREX 5 MG 30 TAB - ستاركوبريكس ٥ ملغ ٣٠ قرصًا",
-"added": "2026-12-14"
-},
-"21996": {
-"src": "elsaeed",
-"sname": "STEADYFUTAL 24 MG 40 TAB - ستيدي فيوتال 24 ملغ 40 قرص",
 "added": "2026-12-14"
 },
 "22016": {
@@ -2969,11 +2769,6 @@
 "sname": "THIONERV 300 MG 20 TAB - ثيونيرف 300 ملغ 20 قرصًا",
 "added": "2026-12-14"
 },
-"22599": {
-"src": "elsaeed",
-"sname": "TIRALEPSY 500 MG 30 TAB - تيراليبسي ٥٠٠ مجم ٣٠ قرصًا",
-"added": "2026-12-14"
-},
 "22600": {
 "src": "elsaeed",
 "sname": "TIRALEPSY XR 500 MG 20 TAB - تيراليبسي إكس آر ٥٠٠ مجم ٢٠ قرصًا",
@@ -3024,11 +2819,6 @@
 "sname": "جينوفيل ادفانس اكياس",
 "added": "2026-12-14"
 },
-"22856": {
-"src": "elsaeed",
-"sname": "TRIGUARD 30 CAP - غطاء تريجارد 30",
-"added": "2026-12-14"
-},
 "22871": {
 "src": "elsaeed",
 "sname": "TRINUTREX 30 CAPSULES - ترينوتركس 30 كبسولة",
@@ -3072,11 +2862,6 @@
 "23309": {
 "src": "elsaeed",
 "sname": "VAXATO 10 MG 10 TAB - فاكساتو 10 ملغ 10 أقراص",
-"added": "2026-12-14"
-},
-"23310": {
-"src": "elsaeed",
-"sname": "VAXATO 15MG 30/TAB - فاكساتو 15 ملغ 30 قرصًا",
 "added": "2026-12-14"
 },
 "23311": {
@@ -3169,11 +2954,6 @@
 "sname": "XALATAN 50MCG/ML EYE DROP 2.5ML - زالاتان 50 ميكروجرام/مل قطرة للعين 2.5 مل",
 "added": "2026-12-14"
 },
-"23875": {
-"src": "elsaeed",
-"sname": "XILOPRED 4mg 20 TAB - زيلوبريد 4 ملغ 20 قرص",
-"added": "2026-12-14"
-},
 "23924": {
 "src": "elsaeed",
 "sname": "ZADITEN 1 MG 30 TAB - زاديتين 1 ملغ 30 قرصًا",
@@ -3212,11 +2992,6 @@
 "24175": {
 "src": "elsaeed",
 "sname": "ANASEZIAGO CREAM 30GM - كريم أناسيسيزياجو 30 جم",
-"added": "2026-12-14"
-},
-"24192": {
-"src": "elsaeed",
-"sname": "ARCOXIA 120 MG 7 TAB - أركوكسيا 120 ملغ 7 أقراص",
 "added": "2026-12-14"
 },
 "24251": {
@@ -3262,11 +3037,6 @@
 "24609": {
 "src": "elsaeed",
 "sname": "GLAMY LAB ANTI- WRINKLES GEL 50 GM - جل جلامي لاب المضاد للتجاعيد 50 غرام",
-"added": "2026-12-14"
-},
-"24627": {
-"src": "elsaeed",
-"sname": "GOURYST 0.5 MG 100 TAB - غوريست 0.5 ملغ 100 قرص",
 "added": "2026-12-14"
 },
 "24656": {
@@ -3432,11 +3202,6 @@
 "26202": {
 "src": "elsaeed",
 "sname": "ALEJON WHITENING CLEANSER 200 ML - غسول أليخون لتفتيح البشرة 200 مل",
-"added": "2026-12-14"
-},
-"26242": {
-"src": "elsaeed",
-"sname": "ARIPIPREX 30 MG 30 TAB - أريببريكس 30 ملغ 30 قرص",
 "added": "2026-12-14"
 },
 "26247": {
@@ -6152,41 +5917,6 @@
 "12795": {
 "src": "drugbook-store",
 "sname": "كيبوركس 1جم اقراص",
-"added": "2026-12-14"
-},
-"26199": {
-"src": "alfouad",
-"sname": "كريم أليجون يوريا 200 مل",
-"added": "2026-12-14"
-},
-"3201": {
-"src": "alfouad",
-"sname": "Soralone Urea 5% Hand Cream 60ml",
-"added": "2026-12-14"
-},
-"27318": {
-"src": "alfouad",
-"sname": "SVR Spirial Deo-Cream 50ML",
-"added": "2026-12-14"
-},
-"22223": {
-"src": "alfouad",
-"sname": "SVR Sebiaclear Gel Moussant 200ml",
-"added": "2026-12-14"
-},
-"27319": {
-"src": "alfouad",
-"sname": "SVR Spirial Roll-On 50ML",
-"added": "2026-12-14"
-},
-"5919": {
-"src": "alfouad",
-"sname": "جل كريم سورالون يوريا 60 مل ",
-"added": "2026-12-14"
-},
-"22809": {
-"src": "alfouad",
-"sname": "ليميتلس مان ماكس 100 قرص",
 "added": "2026-12-14"
 }
 }
